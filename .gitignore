@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 backend/venv/
 backend/__pycache__/
@@ -16,3 +17,6 @@ frontend/.env*.local
 # Others
 .DS_Store
 __pycache__/
+=======
+
+>>>>>>> 68ae0b9fa4965deeee1446242ab7cd0f85bf93db

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🛒 Mart Lead Generator
 An AI-powered lead generation system that automates the discovery, enrichment, classification, and management of retail business leads. The platform scrapes businesses from Google Maps, extracts contact information from websites and social media, classifies businesses using AI, and provides a centralized dashboard for lead management.
 
@@ -164,3 +165,6 @@ Monitor scraping jobs regularly for failures.
 Secure API keys using environment variables.
 📄 License
 This project is intended for educational and business automation purposes.
+=======
+# Mart-lead-generator
+>>>>>>> 68ae0b9fa4965deeee1446242ab7cd0f85bf93db
